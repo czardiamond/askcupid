@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@1,6..72,400;1,6..72,500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Newsreader:ital,opsz,wght@1,6..72,400;1,6..72,500&display=swap');
 /* AskCupid — Liquid Glass / HIG maturity
    Clarity, deference, depth. Glass is the material, content leads.
    Palette: Plum #381932 · Orange #EC5E27 · Milk #FDFDF1 / #FFF3E6 */
@@ -256,3 +256,169 @@ footer p{color:#d8c3cf;max-width:480px;line-height:1.62;margin:14px 0 30px}
   :root{--mut:#54394c;--line:rgba(56,25,50,.32)}
   .card,.row{border-color:rgba(56,25,50,.3)}
 }
+
+/* ---------- Small motion design: mature, physical, restrained ---------- */
+:root{--spring:cubic-bezier(.34,1.4,.4,1);--out:cubic-bezier(.22,1,.36,1)}
+::view-transition-old(root){animation:vtOut .28s var(--out) both}
+::view-transition-new(root){animation:vtIn .42s var(--out) both}
+@keyframes vtOut{to{opacity:0;transform:translateY(-8px) scale(.998)}}
+@keyframes vtIn{from{opacity:0;transform:translateY(14px) scale(.998)}}
+.viewWrap{animation:viewIn .5s var(--out) both}
+@keyframes viewIn{from{opacity:0;transform:translateY(16px)}}
+/* Nav pill morphs as you scroll */
+header{transition:margin .45s var(--out),padding .45s var(--out),box-shadow .45s var(--out),background .45s}
+header.scrolled{padding-top:5px;padding-bottom:5px;background:rgba(253,253,241,.78);box-shadow:var(--spec),0 18px 44px rgba(56,25,50,.18)}
+header nav button{position:relative;transition:background .3s,color .3s,transform .3s var(--spring)}
+header nav button:active{transform:scale(.94)}
+header nav button.on{animation:pillIn .45s var(--spring) both}
+@keyframes pillIn{from{transform:scale(.82)}}
+.logo{transition:transform .3s var(--spring)}
+.logo:hover{transform:scale(1.03)}.logo:active{transform:scale(.96)}
+.logo::after{display:inline-block;animation:beat 2.4s ease-in-out infinite}
+/* Cursor-follow glass highlight (desktop, vars set in JS) */
+header::before,.productGrid::before,.card::before,.areas::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .35s;
+  background:radial-gradient(340px circle at var(--mx,50%) var(--my,50%),rgba(255,255,255,.5),transparent 62%)}
+header,.productGrid,.card,.areas{position:relative}
+header:hover::before,.productGrid:hover::before,.card:hover::before,.areas:hover::before{opacity:1}
+.card,.areas{overflow:hidden}
+.productGrid{overflow:hidden}
+/* Buttons: press physics everywhere */
+button{transition:transform .22s var(--spring),background .25s,color .25s,box-shadow .3s var(--out)}
+button:active{transform:scale(.96)}
+.primary.magnet{transition:transform .18s var(--out),box-shadow .3s}
+.textBtn{transition:letter-spacing .3s var(--out),transform .22s var(--spring),background .25s}
+.textBtn:hover{letter-spacing:.01em}
+.chips button:active,.steps button:active{transform:scale(.93)}
+.chips button.on,.steps button.on{animation:pillIn .4s var(--spring) both}
+.pick.sel{animation:pillIn .4s var(--spring) both}
+.check input{transition:transform .25s var(--spring)}
+.check input:checked{transform:scale(1.15)}
+input[type=range]{transition:opacity .3s}
+/* Arrow flight + heart */
+.arrow path:first-child{stroke-dasharray:340;stroke-dashoffset:340;animation:flight 2.2s var(--out) .3s both}
+.arrow path:nth-child(2){opacity:0;animation:fadeIn .4s ease 2.1s both}
+@keyframes flight{to{stroke-dashoffset:0}}
+@keyframes fadeIn{to{opacity:1}}
+/* Progress shimmer sweep */
+.bar2 i{position:relative;overflow:hidden}
+.bar2 i::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 30%,rgba(255,255,255,.65) 50%,transparent 70%);transform:translateX(-120%);animation:sweep 2.8s var(--out) 1s infinite}
+@keyframes sweep{55%,100%{transform:translateX(120%)}}
+/* Match cards: swipe-in stagger + tilt handled in JS */
+.grid .card{animation:cardIn .65s var(--out) both}
+.grid .card:nth-child(2){animation-delay:.07s}.grid .card:nth-child(3){animation-delay:.14s}
+.grid .card:nth-child(4){animation-delay:.21s}.grid .card:nth-child(5){animation-delay:.28s}.grid .card:nth-child(6){animation-delay:.35s}
+@keyframes cardIn{from{opacity:0;transform:translateY(22px) rotate(.6deg)}}
+.card.tilt,.pPerson.tilt{transition:transform .16s var(--out);will-change:transform}
+.pPerson{transition:background .3s,transform .3s var(--out);border-radius:16px;padding-left:10px;padding-right:10px}
+.pPerson:hover{background:rgba(255,255,255,.45)}
+.avatar{transition:transform .35s var(--spring)}
+.pPerson:hover .avatar{transform:scale(1.1) rotate(-4deg)}
+.row{animation:cardIn .55s var(--out) both;transition:transform .3s var(--out),box-shadow .3s}
+.row:hover{transform:translateX(4px)}
+.success{animation:cardIn .5s var(--spring) both}
+.score{animation:pillIn .6s var(--spring) both}
+/* Scroll reveals, staggered children — only when JS motion is on */
+.motion-ok .reveal{opacity:0;transform:translateY(28px);transition:opacity .8s var(--out),transform .8s var(--out)}
+.motion-ok .reveal.in{opacity:1;transform:none}
+.motion-ok .editorial article{opacity:0;transform:translateY(24px);transition:opacity .7s var(--out) calc(var(--d,0)*.12s),transform .7s var(--out) calc(var(--d,0)*.12s)}
+.motion-ok .editorial.in article{opacity:1;transform:none}
+.hero h1{animation:heroIn .9s var(--out) both}
+.heroRow{animation:heroIn .9s var(--out) .14s both}
+.hero .note{animation:heroIn .9s var(--out) .26s both}
+@keyframes heroIn{from{opacity:0;transform:translateY(30px)}}
+.split img,.room img,.productPhoto img{transition:transform 1.2s var(--out)}
+.split:hover img,.room figure:hover img{transform:scale(1.025)}
+.room figure{overflow:hidden;border-radius:var(--r-md)}
+.areas p{transition:letter-spacing .6s var(--out)}
+.areas:hover p{letter-spacing:-.005em}
+/* FAQ smooth accordion */
+.faqItem{border-top:1px solid var(--line)}
+.faqBtn{width:100%;display:flex;justify-content:space-between;align-items:center;gap:16px;background:none;border:0;padding:16px 2px;font-weight:600;font-size:17px;color:var(--plum);text-align:left}
+.faqIcon{display:grid;place-items:center;width:34px;height:34px;flex:none;border-radius:50%;background:rgba(255,243,230,.9);border:1px solid var(--edge);box-shadow:var(--spec);font-size:20px;font-weight:400;transition:transform .45s var(--spring),background .3s}
+.faqItem.open .faqIcon{transform:rotate(45deg);background:var(--orange)}
+.faqBody{display:grid;grid-template-rows:0fr;transition:grid-template-rows .5s var(--out)}
+.faqItem.open .faqBody{grid-template-rows:1fr}
+.faqBody>div{overflow:hidden}
+.faqBody p{opacity:0;transform:translateY(-6px);transition:opacity .4s ease .08s,transform .4s var(--out) .08s;margin:0 0 20px}
+.faqItem.open .faqBody p{opacity:1;transform:none}
+/* Menu morph */
+.menuBtn{align-items:center;gap:9px}
+.menuIcon{position:relative;width:18px;height:12px;display:inline-block}
+.menuIcon i{position:absolute;left:0;width:100%;height:2px;border-radius:2px;background:var(--plum);transition:transform .4s var(--spring),top .4s var(--spring)}
+.menuIcon i:first-child{top:1px}.menuIcon i:last-child{top:9px}
+.menuBtn.open .menuIcon i:first-child{top:5px;transform:rotate(45deg)}
+.menuBtn.open .menuIcon i:last-child{top:5px;transform:rotate(-45deg)}
+@media(max-width:900px){
+  .menuBtn{display:inline-flex}
+  header nav{display:flex;opacity:0;pointer-events:none;transform:translateY(-10px) scale(.97);transform-origin:top center;transition:opacity .35s var(--out),transform .45s var(--spring)}
+  header nav.open{opacity:1;pointer-events:auto;transform:none}
+  header nav button{opacity:0;transform:translateY(8px);transition:opacity .35s ease,transform .45s var(--spring),background .25s}
+  header nav.open button{opacity:1;transform:none}
+  header nav.open button:nth-child(2){transition-delay:.04s}header nav.open button:nth-child(3){transition-delay:.08s}
+  header nav.open button:nth-child(4){transition-delay:.12s}header nav.open button:nth-child(5){transition-delay:.16s}
+  header nav.open button:nth-child(6){transition-delay:.2s}header nav.open button:nth-child(7){transition-delay:.24s}
+  header nav.open button:nth-child(8){transition-delay:.28s}
+}
+/* Loader skeleton shimmer + exit */
+#loader{transition:opacity .45s var(--out),transform .45s var(--out)}
+#loader.done{opacity:0;transform:scale(1.02);pointer-events:none}
+@media(prefers-reduced-motion:reduce){
+  .motion-ok .reveal,.motion-ok .editorial article{opacity:1;transform:none}
+  header nav{transition:none}
+  .faqBody{transition:none}
+}
+
+/* Browser QA fixes + cat pop + logo */
+.heroRow{justify-content:flex-start;align-items:center;gap:28px 44px}
+.hero .cta{margin:0}
+.hero h1{max-width:760px}
+.heroCard{position:absolute;z-index:1;right:clamp(24px,6vw,84px);top:clamp(120px,16vw,190px);width:250px;padding:20px 22px;border-radius:24px;color:var(--milk-2);
+ background:rgba(255,243,230,.12);-webkit-backdrop-filter:blur(18px) saturate(1.6);backdrop-filter:blur(18px) saturate(1.6);
+ border:1px solid rgba(255,255,255,.3);box-shadow:var(--spec-dark),0 24px 50px rgba(0,0,0,.28);
+ display:flex;flex-direction:column;gap:5px;animation:floaty 5s ease-in-out infinite}
+.heroCard span{font-family:'Great Vibes',cursive;font-size:30px;line-height:1;color:#ffb59a}
+.heroCard b{font-size:17px}.heroCard small{color:#e8d2df;font-size:13px}
+.heroCard i{display:block;height:6px;border-radius:99px;background:rgba(255,243,230,.22);overflow:hidden;margin:8px 0 2px}
+.heroCard em{display:block;height:100%;background:var(--orange);border-radius:99px;animation:fill 1.4s var(--out) .5s both;transform-origin:left}
+@keyframes floaty{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-9px) rotate(1deg)}}
+@media(min-width:901px){header nav button:nth-child(6),header nav button:nth-child(7),header nav button:nth-child(8){display:none}}
+header.scrolled{background:rgba(253,253,241,.94);color:var(--plum)}
+header{background:rgba(253,253,241,.82)}
+.note{color:#f3e2ec;font-size:14.5px}
+.editorial article{display:flex;flex-direction:column}
+.editorial .textBtn{margin-top:auto;align-self:flex-start;padding-top:18px}
+.logo{display:inline-flex;align-items:center;gap:9px}
+.logo::after{content:""}
+.logoMark{width:34px;height:34px;flex:none;filter:drop-shadow(0 6px 14px rgba(236,94,39,.35));transition:transform .4s var(--spring)}
+.logo:hover .logoMark{transform:rotate(-7deg) scale(1.07)}
+footer .logoMark{width:42px;height:42px;vertical-align:-12px;margin-right:10px}
+/* Cat pop-up */
+.catPop{position:fixed;z-index:80;right:20px;bottom:20px;width:min(330px,calc(100vw - 32px));padding:22px 24px 20px;text-align:center;border-radius:30px;color:var(--plum);
+ background:rgba(253,253,241,.86);-webkit-backdrop-filter:blur(22px) saturate(1.7);backdrop-filter:blur(22px) saturate(1.7);
+ border:1px solid var(--edge);box-shadow:var(--spec),0 34px 80px rgba(56,25,50,.32);
+ animation:catIn .65s var(--spring) both}
+@keyframes catIn{from{opacity:0;transform:translateY(46px) scale(.86) rotate(2deg)}60%{transform:translateY(-6px) scale(1.02) rotate(-1deg)}}
+.catSvg{width:104px;height:auto;animation:catBob 2.2s ease-in-out infinite;transform-origin:50% 85%}
+@keyframes catBob{0%,100%{transform:translateY(0) rotate(-1.5deg)}50%{transform:translateY(-6px) rotate(1.5deg)}}
+.catEar{fill:var(--plum)}.catFace{fill:var(--milk-2);stroke:var(--plum);stroke-width:3}
+.catEye{fill:var(--plum);animation:blink 3.4s infinite;transform-origin:center}
+@keyframes blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.12)}}
+.catNose{fill:var(--orange)}.catMouth,.catWhisk{fill:none;stroke:var(--plum);stroke-width:2.4;stroke-linecap:round}
+.catHeart{fill:var(--orange);animation:beat 1.8s ease-in-out infinite;transform-origin:60px 38px}
+.catScript{font-family:'Great Vibes',cursive;font-size:40px;line-height:1.05;margin:8px 0 4px;color:var(--plum)}
+.catMsg{margin:0;color:var(--plum-2);font-size:14.5px;line-height:1.5}
+.catClose{position:absolute;top:8px;right:8px;width:40px;height:40px;min-height:40px;border-radius:50%;border:1px solid var(--edge);background:rgba(255,255,255,.7);font-size:20px;color:var(--plum);box-shadow:var(--spec)}
+@media(max-width:1100px){.heroCard{display:none}}
+@media(prefers-reduced-motion:reduce){.catPop,.catSvg,.catEye,.catHeart,.heroCard{animation:none}}
+@media(prefers-reduced-transparency:reduce){.catPop,.heroCard{background:var(--milk)}}
+.lowMode{font-size:19px}
+.lowMode *, .lowMode *::before,.lowMode *::after{animation-duration:.01s!important;transition-duration:.01s!important}
+.lowMode header,.lowMode .productGrid,.lowMode .productBar,.lowMode .areas,.lowMode .ask,.lowMode .catPop{-webkit-backdrop-filter:none;backdrop-filter:none;background:var(--milk)}
+.lowMode img{filter:saturate(.85)}
+.formGrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;margin:14px 0}
+.formGrid input{padding:14px 18px;border-radius:99px;border:1px solid var(--line);font:inherit;background:rgba(255,255,255,.75);color:var(--plum);min-height:52px}
+.empty{padding:34px;border:1.5px dashed rgba(56,25,50,.3);border-radius:var(--r-md);color:var(--mut);text-align:center;background:rgba(253,253,241,.6)}
+.demoToggle{display:inline-flex;align-items:center;gap:7px;cursor:pointer}
+.demoToggle input{width:20px;height:20px;accent-color:var(--orange-deep)}
+.fileBtn{display:inline-flex;align-items:center;cursor:pointer}
+mark{background:var(--orange);color:var(--plum);border-radius:4px;padding:0 3px}
