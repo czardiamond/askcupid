@@ -81,7 +81,7 @@ footer .primary{background:#ec5e27;color:#fff3e6}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 /* Cupid motion */
 .hero{position:relative;overflow:hidden}
-.arrow{position:absolute;right:4vw;top:64px;width:min(340px,52vw);pointer-events:none}
+.arrow{position:absolute;right:7vw;top:64px;width:min(340px,52vw);pointer-events:none}
 .arrow path{stroke:#ec5e27;stroke-width:2.5;fill:none;stroke-dasharray:6 8;animation:dash 2.4s linear infinite}
 .arrow .heart{fill:#ec5e27;transform-origin:center;animation:beat 1.6s ease-in-out infinite}
 @keyframes dash{to{stroke-dashoffset:-56}}
