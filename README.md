@@ -1,2 +1,2 @@
-# askcupid
-AskCupid — Market research, made for Nigeria
+# AskCupid
+Market research demo for Nigeria. Sample data labelled, simulated payouts.
