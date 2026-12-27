@@ -1,0 +1,198 @@
+<!doctype html><html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>AskCupid — 200 research tasks preview</title>
+<meta name="description" content="Preview: how AskCupid looks with 200 research task listings. Generated preview listings, not real clients. Global and inclusive, African Cupids first."/>
+<link rel="icon" type="image/svg+xml" href="./favicon.svg"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@1,9..144,500;1,9..144,650&family=Great+Vibes&display=swap" rel="stylesheet">
+<style>
+:root{--plum:#381932;--plum2:#2b1226;--orange:#ec5e27;--milk:#fdfdf1;--cream:#fff3e6;--ink:#381932;--mut:#7a5c6e;--line:rgba(56,25,50,.12);--glass:rgba(255,243,230,.72)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(70vw 40vw at 90% -10%,rgba(236,94,39,.20),transparent 60%),var(--milk);color:var(--ink);font:17px/1.55 -apple-system,BlinkMacSystemFont,"SF Pro Text",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}button,input,select{font:inherit}
+header{position:sticky;top:12px;z-index:30;margin:12px auto 0;max-width:1180px;width:calc(100% - 24px);display:flex;align-items:center;gap:16px;padding:12px 18px;border-radius:99px;background:var(--glass);backdrop-filter:blur(22px) saturate(1.7);-webkit-backdrop-filter:blur(22px) saturate(1.7);border:1px solid rgba(255,255,255,.65);box-shadow:inset 0 1px 0 rgba(255,255,255,.8),0 18px 44px rgba(56,25,50,.14)}
+.wordmark{font-weight:800;letter-spacing:-.03em;font-size:24px;text-decoration:none}.wordmark em{font-family:Fraunces,Georgia,serif;font-style:italic;font-weight:650}.heartI{position:relative}.heartI::after{content:"♥";position:absolute;top:-.52em;left:50%;transform:translateX(-50%);font-size:.42em;color:var(--orange)}
+header nav{margin-left:auto;display:flex;gap:6px;align-items:center}header nav a{text-decoration:none;font-weight:600;font-size:15px;padding:10px 14px;border-radius:99px}header nav a:hover{background:rgba(56,25,50,.07)}
+.cta{background:var(--orange);color:var(--plum);font-weight:750;border:0;border-radius:99px;padding:12px 20px;cursor:pointer;box-shadow:0 10px 26px rgba(236,94,39,.35);transition:transform .18s}.cta:active{transform:scale(.96)}
+main{max-width:1180px;margin:0 auto;padding:28px 18px 90px}
+.hero{background:linear-gradient(155deg,#472540,var(--plum) 55%,var(--plum2));color:var(--cream);border-radius:36px;padding:clamp(30px,6vw,64px);position:relative;overflow:hidden;box-shadow:0 34px 80px rgba(56,25,50,.28)}
+.hero::after{content:"";position:absolute;inset:auto -10% -55% 45%;height:80%;background:radial-gradient(closest-side,rgba(236,94,39,.45),transparent);pointer-events:none}
+.kicker{letter-spacing:.16em;text-transform:uppercase;font-size:12px;font-weight:750;color:#ffb38f;margin:0 0 14px}
+h1{font-size:clamp(40px,7vw,76px);line-height:1.02;letter-spacing:-.035em;margin:0 0 18px;max-width:12ch}h1 em{font-family:Fraunces,Georgia,serif;font-style:italic;font-weight:650;color:#ffc4a3}
+.hero p.sub{max-width:58ch;color:#ecd9e2;margin:0 0 26px;font-size:19px}
+.stats{display:flex;flex-wrap:wrap;gap:12px;position:relative;z-index:1}.stat{background:rgba(255,243,230,.10);border:1px solid rgba(255,255,255,.24);backdrop-filter:blur(14px);border-radius:20px;padding:14px 18px;min-width:132px}.stat b{font-size:28px;display:block;letter-spacing:-.02em}.stat span{font-size:13px;color:#d8c3cf}
+.notice{margin:18px 0 0;padding:14px 18px;border-radius:18px;background:#fff8ec;border:1px solid #f3d9b8;color:#6b4a1f;font-size:15px}
+.toolbar{position:sticky;top:86px;z-index:20;margin:26px 0 8px;padding:14px;border-radius:26px;background:var(--glass);backdrop-filter:blur(22px) saturate(1.7);-webkit-backdrop-filter:blur(22px) saturate(1.7);border:1px solid rgba(255,255,255,.65);box-shadow:0 18px 44px rgba(56,25,50,.12);display:grid;grid-template-columns:2fr 1fr 1fr 1fr 1fr;gap:10px}
+.toolbar input,.toolbar select{min-height:50px;border-radius:16px;border:1px solid var(--line);background:rgba(255,255,255,.75);padding:0 14px;color:var(--ink);width:100%}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 4px}.chip{border:1px solid var(--line);background:rgba(255,255,255,.6);border-radius:99px;padding:9px 15px;cursor:pointer;font-weight:650;font-size:14px;min-height:42px}.chip.on{background:var(--plum);color:var(--cream);border-color:var(--plum)}
+.count{color:var(--mut);font-size:15px;margin:16px 2px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:16px}
+.card{background:rgba(255,255,255,.72);border:1px solid rgba(255,255,255,.8);border-radius:28px;padding:22px;box-shadow:inset 0 1px 0 #fff,0 16px 40px rgba(56,25,50,.08);cursor:pointer;text-align:left;width:100%;transition:transform .2s,box-shadow .2s;animation:rise .5s both;animation-delay:calc(var(--i)*35ms)}
+.card:hover{transform:translateY(-4px);box-shadow:0 24px 54px rgba(56,25,50,.14)}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.meta{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}.pill{font-size:12px;font-weight:750;letter-spacing:.04em;padding:5px 10px;border-radius:99px;background:var(--cream);color:#9a3d12}.pill.africa{background:var(--plum);color:#ffc4a3}.pill.method{background:#f1e4ee;color:var(--plum)}
+.card h3{margin:0 0 8px;font-size:21px;letter-spacing:-.02em;line-height:1.25}.card p{margin:0 0 16px;color:var(--mut);font-size:15px}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:8px 14px;font-size:14px;border-top:1px solid var(--line);padding-top:14px}.facts b{display:block;font-size:17px}.facts span{color:var(--mut)}
+.bar{display:block;height:7px;border-radius:99px;background:rgba(56,25,50,.10);margin-top:14px;overflow:hidden}.bar i{display:block;height:100%;background:var(--orange);border-radius:99px}
+.spots{display:block;font-size:13px;color:var(--mut);margin-top:7px}
+.pager{display:flex;gap:8px;justify-content:center;align-items:center;margin:34px 0 0;flex-wrap:wrap}.pager button{min-width:48px;min-height:48px;border-radius:16px;border:1px solid var(--line);background:rgba(255,255,255,.7);cursor:pointer;font-weight:700}.pager button.on{background:var(--plum);color:var(--cream)}.pager button:disabled{opacity:.4}
+.empty{text-align:center;padding:70px 20px;color:var(--mut)}
+dialog{border:0;padding:0;background:transparent;max-width:min(880px,calc(100vw - 24px));width:100%}dialog::backdrop{background:rgba(43,18,38,.55);backdrop-filter:blur(8px)}
+.sheet{background:var(--milk);border-radius:34px;max-height:calc(100dvh - 36px);overflow:auto;padding:clamp(24px,5vw,44px);box-shadow:0 40px 100px rgba(0,0,0,.35)}
+.sheet h2{font-size:clamp(28px,5vw,42px);letter-spacing:-.03em;line-height:1.1;margin:10px 0}
+.close{float:right;width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:#fff;cursor:pointer;font-size:20px}
+.detailGrid{display:grid;grid-template-columns:1.5fr 1fr;gap:26px}.side{background:var(--cream);border-radius:24px;padding:20px;height:fit-content}.side div{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px solid var(--line);font-size:15px}.side div:last-child{border:0}
+h4{margin:26px 0 10px;font-size:18px;letter-spacing:-.01em}ol.steps{padding-left:22px;color:#54384c}ol.steps li{margin:8px 0}
+label.q{display:block;margin:14px 0;font-weight:650}label.q select,label.q input{margin-top:7px;width:100%;min-height:50px;border-radius:16px;border:1px solid var(--line);padding:0 14px;background:#fff}
+.consent{display:flex;gap:12px;align-items:flex-start;background:#fff8ec;border:1px solid #f3d9b8;border-radius:18px;padding:16px;margin:20px 0;font-size:15px}.consent input{width:22px;height:22px;accent-color:var(--orange);flex:none}
+.catPop{position:fixed;right:18px;bottom:18px;z-index:60;width:min(340px,calc(100vw - 36px));background:rgba(255,243,230,.92);backdrop-filter:blur(20px);border:1px solid rgba(255,255,255,.8);border-radius:28px;padding:22px;text-align:center;box-shadow:0 30px 70px rgba(56,25,50,.28);animation:pop .45s cubic-bezier(.2,1.4,.4,1) both}
+@keyframes pop{from{opacity:0;transform:translateY(24px) scale(.94)}to{opacity:1;transform:none}}
+.catPop .calli{font-family:"Great Vibes",cursive;font-size:38px;line-height:1.15;color:var(--plum);margin:8px 0 4px}.catPop p{margin:0;color:var(--mut);font-size:14px}
+.catPop button{position:absolute;top:10px;right:10px;width:40px;height:40px;border-radius:50%;border:0;background:rgba(56,25,50,.07);cursor:pointer}
+footer{max-width:1180px;margin:0 auto;padding:0 18px 44px;color:var(--mut);font-size:14px}
+@media(max-width:820px){.toolbar{grid-template-columns:1fr 1fr;top:78px}.toolbar input{grid-column:1/-1}.detailGrid{grid-template-columns:1fr}header nav a:not(.cta){display:none}.grid{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style></head><body>
+<header><a class="wordmark" href="./">Ask<em>Cup<span class="heartI">ı</span>d</em></a>
+<nav><a href="./">Home</a><a href="./#dashboard">Dashboard</a><button class="cta" onclick="document.getElementById('tasks').scrollIntoView()">Browse tasks</button></nav></header>
+<main>
+<section class="hero"><p class="kicker">Research tasks · Preview</p>
+<h1>200 ways to be <em>heard.</em></h1>
+<p class="sub">This is how AskCupid looks with a full board: research tasks from around the world, African Cupids first in line — verified, fairly paid in local currency, in your own language.</p>
+<div class="stats" id="stats"></div></section>
+<p class="notice"><strong>Preview only.</strong> These 200 listings are generated to show the board at scale — they are not real clients, and applying here does not book a paid session.</p>
+
+<div class="toolbar" id="tasks" role="search">
+<input id="q" type="search" placeholder="Search tasks, cities, topics…" aria-label="Search tasks"/>
+<select id="fCat" aria-label="Category"></select>
+<select id="fMethod" aria-label="Method"></select>
+<select id="fRegion" aria-label="Region"><option value="">All regions</option><option value="africa">Africa first</option><option value="global">Global</option></select>
+<select id="sort" aria-label="Sort"><option value="featured">Featured</option><option value="pay">Highest pay</option><option value="short">Shortest first</option><option value="spots">Most spots left</option><option value="closing">Closing soon</option></select>
+</div>
+<div class="chips" id="chips"></div>
+<p class="count" id="count" aria-live="polite"></p>
+<div class="grid" id="grid"></div>
+<div class="pager" id="pager"></div>
+</main>
+<footer>AskCupid is a research platform. Everybody here is a Cupid. Preview listings are generated, not real clients.</footer>
+
+<dialog id="detail" aria-labelledby="dTitle"><div class="sheet" id="sheet"></div></dialog>
+<div id="popHost"></div>
+
+<script>
+// Seeded generator — same 200 tasks every visit
+let seed=20261227; const rnd=()=>{seed=(seed*1103515245+12345)%2147483648;return seed/2147483648};
+const pick=a=>a[Math.floor(rnd()*a.length)], int=(a,b)=>a+Math.floor(rnd()*(b-a+1));
+const places=[
+ // Africa first (~60%)
+ ['Lagos','Nigeria','₦','English / Pidgin',1],['Abuja','Nigeria','₦','English',1],['Accra','Ghana','GH₵','English / Twi',1],
+ ['Nairobi','Kenya','KSh','English / Swahili',1],['Johannesburg','South Africa','R','English / Zulu',1],['Cape Town','South Africa','R','English / Afrikaans',1],
+ ['Cairo','Egypt','E£','Arabic',1],['Kigali','Rwanda','RF','Kinyarwanda / English',1],['Dakar','Senegal','CFA','French / Wolof',1],
+ ['Abidjan',"Côte d'Ivoire",'CFA','French',1],['Dar es Salaam','Tanzania','TSh','Swahili',1],['Kampala','Uganda','USh','English / Luganda',1],
+ // Global
+ ['London','United Kingdom','£','English',0],['Toronto','Canada','$','English',0],['New York','United States','$','English / Spanish',0],
+ ['Berlin','Germany','€','German / English',0],['Mumbai','India','₹','Hindi / English',0],['São Paulo','Brazil','R$','Portuguese',0],
+ ['Sydney','Australia','A$','English',0],['Singapore','Singapore','S$','English / Mandarin',0]];
+const cats={
+ 'Fintech':['mobile money transfers','saving in an app','paying bills by phone','agent banking','a new budgeting feature','cross-border payments'],
+ 'Health':['booking a clinic visit','a pharmacy delivery app','managing medication reminders','telehealth follow-ups','health insurance sign-up'],
+ 'E-commerce':['shopping for groceries online','returns and refunds','buy-now-pay-later checkout','finding sizes on a fashion app','marketplace seller tools'],
+ 'Education':['learning on a phone','exam revision apps','paying school fees online','choosing an online course','tutoring for children'],
+ 'Transport':['booking rides across the city','bus and train tickets','delivering parcels','fuel and charging payments','planning a long trip'],
+ 'Food':['ordering lunch at work','cooking with a recipe app','grocery prices this month','a new snack brand','restaurant reservations'],
+ 'Media':['watching short video','podcasts on the commute','news you trust','music streaming plans','live sports on a phone'],
+ 'Work':['finding clients online','invoicing as a freelancer','remote team tools','job applications','learning new work skills'],
+ 'Housing':['searching for a flat','paying rent in parts','home repairs booking','neighbourhood safety','moving house services'],
+ 'Energy':['prepaid electricity tokens','solar for the home','cooking gas refills','power outage updates','energy-saving appliances'],
+ 'Agriculture':['selling produce to buyers','weather alerts for farmers','input prices and credit','storage and transport','farm record keeping'],
+ 'Beauty & care':['skincare routines','booking salon appointments','hair products that work','baby care essentials','fitness tracking']};
+const methods=['Moderated interview','AI-moderated interview','Survey','Diary study','Prototype test','Unmoderated task','Focus group'];
+const audiences=['everyday users','small business owners','students','parents','young professionals','first-time smartphone users','frequent travellers','creators','caregivers','shop owners'];
+const screeners={
+ default:['How often do you do this in a typical month?','Which device would you join from?','Have you taken part in a paid research session in the last 3 months?'],
+ Fintech:['Which money app do you use most?','When did you last send money to someone?','Have you ever had a transfer fail or hang?'],
+ Health:['When did you last visit a clinic or pharmacy?','Do you manage medication for yourself or someone else?','How do you usually book care?'],
+ 'E-commerce':['What did you last buy online?','How do you usually pay at checkout?','Have you returned an online order before?'],
+ Education:['What are you learning right now, if anything?','How much time do you study on your phone each week?','Who pays for your learning?']};
+const rate={'₦':210,'GH₵':2.1,'KSh':22,'R':3.1,'E£':8.2,'RF':22,'CFA':100,'TSh':430,'USh':620,'£':0.14,'$':0.17,'€':0.16,'₹':14,'R$':0.9,'A$':0.26,'S$':0.23};
+const tasks=Array.from({length:200},(_,i)=>{
+ const africa=rnd()<0.6, pool=places.filter(p=>p[4]===(africa?1:0)), [city,country,cur,lang]=pick(pool);
+ const cat=pick(Object.keys(cats)), topic=pick(cats[cat]), method=pick(methods), aud=pick(audiences);
+ const mins=method==='Survey'?int(8,20):method==='Diary study'?int(60,180):int(25,75);
+ const pay=Math.round(mins*rate[cur]*(0.8+rnd()*0.7)/ (rate[cur]>50?100:1))*(rate[cur]>50?100:1);
+ const total=int(6,40), left=int(0,total);
+ return {id:i+1,cat,topic,method,aud,city,country,cur,lang,africa,mins,pay,total,left,
+  mode:rnd()<0.82?'Remote':(rnd()<0.5?'In person':'Hybrid'), closes:int(1,21),
+  title:`${topic[0].toUpperCase()+topic.slice(1)} — ${method.toLowerCase()} with ${aud}`,
+  brief:`We are studying how ${aud} in ${city} handle ${topic}. You will ${method==='Survey'?'answer a short set of questions':method==='Diary study'?'share short daily entries over a few days':method==='Prototype test'?'try an early design and think aloud':'talk through your real experience'} — no right answers, and nothing to prepare. Your answers help a research team make decisions with real people in the room, not guesses.`};
+});
+const fmt=t=>t.cur+t.pay.toLocaleString();
+document.getElementById('stats').innerHTML=[[200,'research tasks'],[tasks.filter(t=>t.africa).length,'Africa-first listings'],[new Set(tasks.map(t=>t.country)).size,'countries'],[new Set(tasks.map(t=>t.lang)).size,'language options']].map(s=>`<div class="stat"><b>${s[0]}</b><span>${s[1]}</span></div>`).join('');
+
+const $=id=>document.getElementById(id), PAGE=24; let page=1, chip='';
+const fill=(id,vals,label)=>{$(id).innerHTML=`<option value="">${label}</option>`+vals.map(v=>`<option>${v}</option>`).join('')};
+fill('fCat',Object.keys(cats),'All categories'); fill('fMethod',methods,'All methods');
+$('chips').innerHTML=['',...Object.keys(cats).slice(0,8)].map(c=>`<button class="chip${c===''?' on':''}" data-c="${c}">${c||'All tasks'}</button>`).join('');
+$('chips').onclick=e=>{const b=e.target.closest('.chip');if(!b)return;chip=b.dataset.c;[...$('chips').children].forEach(x=>x.classList.toggle('on',x===b));page=1;render()};
+
+function filtered(){
+ const q=$('q').value.trim().toLowerCase();
+ let list=tasks.filter(t=>(!chip||t.cat===chip)&&(!$('fCat').value||t.cat===$('fCat').value)&&(!$('fMethod').value||t.method===$('fMethod').value)
+  &&(!$('fRegion').value||($('fRegion').value==='africa')===!!t.africa)
+  &&(!q||`${t.title} ${t.city} ${t.country} ${t.cat} ${t.lang}`.toLowerCase().includes(q)));
+ const usd=t=>t.pay/rate[t.cur];
+ ({pay:()=>list.sort((a,b)=>usd(b)-usd(a)),short:()=>list.sort((a,b)=>a.mins-b.mins),spots:()=>list.sort((a,b)=>b.left-a.left),
+   closing:()=>list.sort((a,b)=>a.closes-b.closes),featured:()=>list.sort((a,b)=>(b.africa-a.africa)||b.left-a.left)})[$('sort').value]();
+ return list;
+}
+function render(){
+ const list=filtered(), pages=Math.max(1,Math.ceil(list.length/PAGE)); page=Math.min(page,pages);
+ const slice=list.slice((page-1)*PAGE,page*PAGE);
+ $('count').textContent=list.length?`Showing ${(page-1)*PAGE+1}–${(page-1)*PAGE+slice.length} of ${list.length} tasks · page ${page} of ${pages}`:'';
+ $('grid').innerHTML=slice.length?slice.map((t,i)=>`<button class="card" style="--i:${i%12}" onclick="openTask(${t.id})" aria-label="Open task: ${t.title}">
+  <span class="meta"><span class="pill">${t.cat}</span><span class="pill method">${t.method}</span>${t.africa?'<span class="pill africa">Africa first</span>':''}</span>
+  <h3>${t.title}</h3><p>${t.city}, ${t.country} · ${t.lang} · ${t.mode}</p>
+  <span class="facts"><span><b>${fmt(t)}</b>paid in local currency</span><span><b>${t.mins} min</b>${t.mode.toLowerCase()}</span>
+  <span><b>${t.left} of ${t.total}</b>spots left</span><span><b>${t.closes}d</b>until it closes</span></span>
+  <span class="bar"><i style="width:${Math.round((1-t.left/t.total)*100)}%"></i></span>
+  <span class="spots">${t.left===0?'Full — join the waitlist':t.left<=3?'Almost full — match made soon':'Recruiting now'}</span></button>`).join('')
+  :`<div class="empty"><h3>No match yet, Cupid.</h3><p>Try a different search or clear a filter.</p></div>`;
+ $('pager').innerHTML=pages>1?`<button ${page===1?'disabled':''} onclick="goPage(${page-1})" aria-label="Previous page">←</button>`
+  +Array.from({length:pages},(_,i)=>i+1).filter(p=>p===1||p===pages||Math.abs(p-page)<=2).map((p,i,a)=>`${i&&p-a[i-1]>1?'<span>…</span>':''}<button class="${p===page?'on':''}" onclick="goPage(${p})">${p}</button>`).join('')
+  +`<button ${page===pages?'disabled':''} onclick="goPage(${page+1})" aria-label="Next page">→</button>`:'';
+}
+window.goPage=p=>{page=p;render();$('tasks').scrollIntoView({behavior:'smooth'})};
+['q','fCat','fMethod','fRegion','sort'].forEach(id=>$(id).addEventListener('input',()=>{page=1;render()}));
+
+const catSVG=`<svg width="86" height="70" viewBox="0 0 86 70" aria-hidden="true"><path d="M18 26 L12 8 L30 18 M68 26 L74 8 L56 18" fill="#381932"/><ellipse cx="43" cy="40" rx="29" ry="25" fill="#fff" stroke="#381932" stroke-width="3"/><path d="M43 22 c3-5 12-3 12 3 0 5-6 8-12 13-6-5-12-8-12-13 0-6 9-8 12-3z" fill="#ec5e27"/><circle cx="32" cy="42" r="3" fill="#381932"/><circle cx="54" cy="42" r="3" fill="#381932"/><path d="M38 53 q5 4 10 0 M14 48 h14 M58 48 h14" stroke="#381932" stroke-width="2.5" fill="none" stroke-linecap="round"/></svg>`;
+function catPop(title,msg){
+ $('popHost').innerHTML=`<div class="catPop" role="status"><button aria-label="Dismiss" onclick="document.getElementById('popHost').innerHTML=''">×</button>${catSVG}<div class="calli">${title}</div><p>${msg}</p></div>`;
+ setTimeout(()=>$('popHost').innerHTML='',6500);
+}
+window.openTask=id=>{
+ const t=tasks.find(x=>x.id===id), qs=screeners[t.cat]||screeners.default;
+ $('sheet').innerHTML=`<button class="close" aria-label="Close" onclick="document.getElementById('detail').close()">×</button>
+ <span class="meta"><span class="pill">${t.cat}</span><span class="pill method">${t.method}</span>${t.africa?'<span class="pill africa">Africa first</span>':''}<span class="pill">Preview listing</span></span>
+ <h2 id="dTitle">${t.title}</h2><p style="color:var(--mut)">${t.city}, ${t.country} · ${t.lang} · ${t.mode} · for ${t.aud}</p>
+ <div class="detailGrid"><div>
+  <h4>The brief</h4><p>${t.brief}</p>
+  <h4>How it works</h4><ol class="steps">
+   <li><strong>Answer the screener</strong> below — two minutes, honest answers only.</li>
+   <li><strong>Match made:</strong> if you fit the quota, you get a session time in your timezone and a tech check.</li>
+   <li><strong>Take part</strong> — ${t.mins} minutes, ${t.mode.toLowerCase()}, in ${t.lang}. Audio-only fallback if data is tight.</li>
+   <li><strong>Get paid</strong> ${fmt(t)} in local currency after the session, tracked in your AskCupid wallet.</li></ol>
+  <h4>Timeline</h4><p>Applications close in ${t.closes} day${t.closes>1?'s':''}. Sessions run the following week; payment lands within 3 working days of taking part.</p>
+  <form id="applyForm"><h4>Screener</h4>
+   ${qs.map((q,i)=>`<label class="q">${q}<select required name="q${i}"><option value="">Choose…</option><option>Often</option><option>Sometimes</option><option>Rarely</option><option>Never / not applicable</option></select></label>`).join('')}
+   <label class="q">Your name<input required name="name" autocomplete="name" placeholder="e.g. Adaeze O."/></label>
+   <label class="q">Email for your invite<input required type="email" name="email" autocomplete="email" placeholder="you@example.com"/></label>
+   <label class="consent"><input type="checkbox" required/><span>I consent to AskCupid storing these answers to match me to this study, under NDPA/GDPR-framed privacy rules. I understand this is a <strong>preview listing</strong> — no real client, session or payment is booked by applying here.</span></label>
+   <button class="cta" type="submit" style="min-height:54px;width:100%">${t.left===0?'Join the waitlist':'Apply as a Cupid'} · ${fmt(t)} · ${t.mins} min</button>
+  </form></div>
+ <aside class="side"><div><span>Pay</span><strong>${fmt(t)}</strong></div><div><span>Duration</span><strong>${t.mins} min</strong></div>
+ <div><span>Method</span><strong>${t.method}</strong></div><div><span>Where</span><strong>${t.mode} · ${t.city}</strong></div>
+ <div><span>Language</span><strong>${t.lang}</strong></div><div><span>Spots left</span><strong>${t.left} of ${t.total}</strong></div>
+ <div><span>Closes in</span><strong>${t.closes} days</strong></div><div><span>Paid via</span><strong>Local currency wallet</strong></div></aside></div>`;
+ $('detail').showModal();
+ $('applyForm').onsubmit=e=>{e.preventDefault();const name=new FormData(e.target).get('name');
+  $('detail').close();catPop('Match made, Cupid!',`Thanks ${name} — preview application noted for “${t.topic}”. No real session booked.`);};
+};
+render();
+</script></body></html>
