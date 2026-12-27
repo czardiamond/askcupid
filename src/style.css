@@ -526,3 +526,11 @@ header nav{align-items:center;gap:4px}
  .hero .arrow{width:min(250px,58vw);right:18px;top:22px;opacity:.5}
 }
 @media(prefers-reduced-motion:reduce){.navDrop,.navChevron,.faq summary::after{transition:none}}
+
+/* Hero headline = logo wordmark style */
+.heroWordmark{font-weight:750;letter-spacing:-.045em;color:var(--milk-2,#fff3e6)}
+.heroWordmark em{font-family:Georgia,'Times New Roman',serif;font-style:italic;font-weight:700;letter-spacing:-.03em;color:#ffb59a}
+.heroWordmark .heartI{position:relative;display:inline-block}
+.heroWordmark .heartI::after{content:"♥";position:absolute;left:50%;top:-.52em;transform:translateX(-50%);font-size:.42em;font-style:normal;color:var(--orange);line-height:1;animation:beat 2.4s ease-in-out infinite}
+.heroDot{color:var(--milk-2,#fff3e6)}
+@media(prefers-reduced-motion:reduce){.heroWordmark .heartI::after{animation:none}}
