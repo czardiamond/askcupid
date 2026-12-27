@@ -482,3 +482,12 @@ header{border-radius:999px;box-shadow:0 18px 50px rgba(56,25,50,.16),inset 0 1px
 .heroCard{transform:translateY(calc(var(--sp,0)*-36px))}
 @media(prefers-reduced-motion:reduce){.hero .arrow,.heroCard{transform:none}.backTop{transition:none}}
 .lowMode .card{backdrop-filter:none;-webkit-backdrop-filter:none}
+
+/* Wordmark-only logo */
+.wordmark{font-size:23px;font-weight:750;letter-spacing:-.045em;color:var(--plum);line-height:1}
+.wordmark em{font-family:Georgia,'Times New Roman',serif;font-style:italic;font-weight:700;letter-spacing:-.03em}
+.heartI{position:relative;display:inline-block}
+.heartI::after{content:"♥";position:absolute;left:50%;top:-.52em;transform:translateX(-50%);font-size:.42em;font-style:normal;color:var(--orange);line-height:1;animation:beat 2.4s ease-in-out infinite}
+.footWord{font-size:30px;display:inline-block;margin-bottom:10px}
+@media(prefers-reduced-motion:reduce){.heartI::after{animation:none}}
+@media(min-width:901px){header nav button:nth-child(6),header nav button:nth-child(7),header nav button:nth-child(8){display:block}header nav button{padding:9px 8px;font-size:13px;white-space:nowrap}.demoToggle{white-space:nowrap;font-size:12px}}

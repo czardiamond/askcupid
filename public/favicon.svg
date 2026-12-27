@@ -1,11 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="AskCupid"><defs><linearGradient id="g" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#ec5e27"/><stop offset=".55" stop-color="#f49a6b"/><stop offset="1" stop-color="#fdfdf1"/></linearGradient><radialGradient id="bg" cx=".78" cy=".16" r="1.05"><stop offset="0" stop-color="#5a2a4e"/><stop offset=".55" stop-color="#381932"/><stop offset="1" stop-color="#2a1226"/></radialGradient></defs>
-<rect width="64" height="64" rx="17" fill="url(#bg)"/>
-<path d="M23 27 Q10 17 7 27 Q14 28 16 33 Q9 32 8 39 Q16 42 22 36 Z" fill="#ec5e27" opacity=".92"/>
-<path d="M47 10 Q60 32 47 54" fill="none" stroke="url(#g)" stroke-width="3.4" stroke-linecap="round"/>
-<path d="M47 10 L39 32 L47 54" fill="none" stroke="#fdfdf1" stroke-width="1.3" opacity=".75"/>
-<g fill="url(#g)"><circle cx="20.5" cy="13.5" r="4.2"/><circle cx="27" cy="11" r="4.6"/><circle cx="33" cy="13.5" r="4"/><circle cx="27" cy="19" r="6"/><path d="M24 24 Q19 32 22 39 Q14 48 10 56 Q22 54 28 50 Q34 56 40 55 Q33 46 31 39 Q34 31 30 24 Q27 22 24 24 Z"/></g>
-<path d="M28 29 L45 25" stroke="url(#g)" stroke-width="4.4" stroke-linecap="round"/>
-<path d="M27 34 L39 32" stroke="url(#g)" stroke-width="4.4" stroke-linecap="round"/>
-<path d="M18 32 H50" stroke="#fdfdf1" stroke-width="2.2" stroke-linecap="round"/>
-<path d="M18 32 l-5-3 M18 32 l-5 3" stroke="#ec5e27" stroke-width="2.4" stroke-linecap="round" fill="none"/>
-<path d="M52 28.5 c-3.4-3.8-7-1.7-6.1 1.2.6 2.3 3.5 4 6.1 5.8 2.6-1.8 5.5-3.5 6.1-5.8.9-2.9-2.7-5-6.1-1.2Z" fill="#ec5e27"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="AskCupid"><rect width="64" height="64" rx="16" fill="#381932"/><text x="30" y="47" text-anchor="middle" font-family="Georgia,serif" font-size="42" font-style="italic" font-weight="700" fill="#fdfdf1">A</text><path d="M48 11c-2.8-3.3-7-1.6-6.2 1.4.6 2.3 3.5 3.9 6.2 5.7 2.7-1.8 5.6-3.4 6.2-5.7.8-3-3.4-4.7-6.2-1.4Z" fill="#ec5e27"/></svg>
